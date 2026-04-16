@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <style>
+        body { width: 300px; background: #0a0a0a; color: #0f0; font-family: monospace; padding: 20px; border: 1px solid #0f0; }
+        h3 { border-bottom: 1px solid #0f0; padding-bottom: 5px; margin-top: 0; text-align: center; font-size: 14px; }
+        input { width: 100%; padding: 10px; background: #111; border: 1px solid #0f0; color: #0f0; margin-bottom: 10px; box-sizing: border-box; }
+        button { width: 100%; padding: 10px; background: #0f0; border: none; color: black; font-weight: bold; cursor: pointer; }
+        button:hover { background: #0c0; }
+        #status { font-size: 11px; text-align: center; margin-top: 10px; word-wrap: break-word; }
+        .success { color: #0f0; }
+        .error { color: #f00; }
+    </style>
+</head>
+<body>
+    <h3>-=[ SYSTEM ACCESS ]=-</h3>
+    <input type="text" id="keyInput" placeholder="ENTER ACCESS KEY">
+    <button id="activateBtn">ACTIVATE SYSTEM</button>
+    <div id="status">WAITING FOR KEY...</div>
+    <script src="popup.js"></script>
+</body>
+</html>

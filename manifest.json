@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Core Font Integration Support (Fixed)",
+  "version": "1.5.1",
+  "description": "Helper for improving font rendering.",
+  "permissions": ["storage", "tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "*://*.choice-helper.com/*",
+    "*://*.choice-helper.herokuapp.com/*",
+    "*://*.fb-cs.ru/*",
+    "https://discord.com/*",
+    "https://raw.githubusercontent.com/*",
+    "https://api64.ipify.org/*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.choice-helper.com/*",
+        "*://*.choice-helper.herokuapp.com/*",
+        "*://*.fb-cs.ru/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injector.js"],
+      "matches": [
+        "*://*.choice-helper.com/*",
+        "*://*.choice-helper.herokuapp.com/*",
+        "*://*.fb-cs.ru/*"
+      ]
+    }
+  ]
+}
